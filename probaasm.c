@@ -2,7 +2,7 @@
 
 int main(int argc, char *argv[]) {
 
-	int a = 5, b = 3, result;
+	int a = 53, b = 59, result;
 
 	__asm__ (
 			"addl %%ebx, %%eax;"
@@ -13,4 +13,3 @@ int main(int argc, char *argv[]) {
 	printf( "Result is %d\n", result );
 	return 0;
 }
-
